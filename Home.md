@@ -4,4 +4,4 @@
 
 I intend for this Wiki to serve both as a user manual for the emulator, as well as a general hardware reference for the IBM PC.
 
-If you are new user, please see the MartyPC User Guide.
+If you are new user, please see the [MartyPC User Guide](https://github.com/dbalsom/martypc/wiki/MartyPC-User-Guide).
