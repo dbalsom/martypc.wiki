@@ -39,7 +39,7 @@ remotely via RDP, under virtualization such as VMWare Workstation or VirtualBox,
 
 ## ROMS
 
-MartyPC requires some ROMs for full functionality - please see the ROMS section for more information about what is required. 
+MartyPC requires some ROMs for full functionality - please see the [ROMS section](https://github.com/dbalsom/martypc/wiki/ROMs) for more information about what is required. 
 
 An open-source XT BIOS, [GLaBIOS](https://glabios.org/) is provided with the distribution, so you don't need to hunt anything down for basic functionality. This BIOS is very compatible with legacy hardware and software, but you may wish to substitute an authentic IBM BIOS for that nostalgic experience.
 
