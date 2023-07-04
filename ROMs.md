@@ -24,7 +24,7 @@ Still, the fact that others are happily hosting ROMs is just another reason I do
 
 First of all - you may not need any! MartyPC includes an open-source BIOS, [GLaBIOS](https://glabios.org/), that will allow you to start an IBM PC 5150 or XT 5160 machine, run software from a floppy and use a CGA card.  You only really need an IBM system ROM if you want that authentic, nostalgic experience. 
 
-More advanced features such as hard disk support, EGA and VGA will require a the original manufacturer ROM that was present on the respective expansion card. 
+More advanced features such as hard disk support, EGA and VGA will require the original manufacturer ROM that was present on the respective expansion card. 
 
 ## Using ROMs with MartyPC
 
