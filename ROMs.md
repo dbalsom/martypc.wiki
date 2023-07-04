@@ -51,7 +51,7 @@ The XT has two ROM chips that operate in a pair. Provide one pair of any of the 
 | Description  | Date        | Size  | md5sum                           | MZD                                  | 86Box                     |
 |--------------|-------------|-------|----------------------------------|--------------------------------------|---------------------------|
 | IBM 5160 U18 | 09 May 1986 | 32768 | 9696472098999c02217bf922786c1f4a | BIOS_5160_08NOV82_U18_1501512.BIN | ibmxt86\BIOS_5160_09MAY86_U18_59X7268_62X0890_27256_F800.BIN |
-| IBM 5160 U19 | 09 May 1986 | 32768 | df9f29de490d7f269a6405df1fed69b7 | BIOS_5160_08NOV82_U19_5000027_27256.BIN | n/a |
+| IBM 5160 U19 | 09 May 1986 | 32768 | df9f29de490d7f269a6405df1fed69b7 | BIOS_5160_08NOV82_U19_5000027_27256.BIN | ibmxt86\BIOS_5160_09MAY86_U19_62X0819_68X4370_27256_F000.BIN |
 
 Optionally, you can use the older 1982 BIOS, but it lacks support for 720KB floppy drives:
 
