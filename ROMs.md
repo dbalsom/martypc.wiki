@@ -1,14 +1,41 @@
 # ROMS
 
-Long story short, MartyPC does not include non-free, non-opensource ROMs in its distribution.
+## Why do we need ROMs anyway?
 
-MartyPC includes an open-source BIOS, [GLaBIOS](https://glabios.org/), that will allow you to start an IBM PC 5150 or XT 5160 machine, run software from a floppy and use a CGA card.
+On the PC, at least, a ROM file typically represents code stored on a chip socketed onto a hardware component, whether it was the motherboard or an expansion card. The main system ROM or ROMs comprise the system's BIOS (Basic Input/Output Set), which is basically the low-level operating system of the PC. The BIOS is responsible for testing and initializing the system hardware, expansion cards, and ultimately booting from a floppy or hard disk. At a bare minimum, you need a BIOS ROM for the system to do anything useful.
 
-More advanced features such as hard disks, EGA and VGA will require an original manufacturer ROM.
+Since MartyPC is a low-level emulator, it doesn't attempt to implement functionality the BIOS performs - therefore, you need to provide an appropriate BIOS for MartyPC to use.
+
+## Why not include ROMs with your emulator?
+
+Basically, because I don't have permission. IBM is still in business; their copyright to the original BIOS ROMs on the PC is still in effect. It's doubtful that IBM cares about 40-year old systems software, but I am still respecting their copyright.
+
+## But other emulators include ROMs...
+
+Yes, that's true. Respected emulators like Hampa Hug's [PCE](http://www.hampa.ch/pce/) include IBM's ROMs in their distribution, and the popular PC emulator 86Box even maintains a repository of ROMs [right on their Github](https://github.com/86Box/). [PCjs](https://www.pcjs.org/) has long hosted old IBM and Microsoft software online. And well respected information archives like [minuszerodegrees.net](https://www.minuszerodegrees.net/) maintain ROM files for historical and repair/recovery of retro hardware. There's good reason for this - ROM chips can go bad; without backups of the ROM images a lot of old hardware might otherwise be unrepairable. There comes a certain age where the historical value of preserving - and sharing - hardware and software becomes more valuable than following the letter of the law. 
+
+So why do I make my users jump through hoops? Distribution of ROMs is a touchy subject in the emulator development community, but it's generally frowned upon to request or provide ROMs on development forums and chat rooms. This is perhaps more understandable on console systems where a ROM typically represents a commercial video game, but I'm following the same protocol.
+
+There's of course a huge ethical difference between using a 40 year old system ROM to experience what a retro computer was like, vs pirating the latest Nintendo Switch game for use on [Yuzu](https://github.com/yuzu-emu/yuzu). But legally, there's not much distinction. In the former case, however, the damages could be provably be $0, so that's why no lawyers get involved.
+
+Still, the fact that others are happily hosting ROMs is just another reason I don't need to get involved. You know where to find them; if you didn't notice, I just provided all the links you need.
+
+## Okay, just tell me what ROMs I need.
+
+First of all - you may not need any! MartyPC includes an open-source BIOS, [GLaBIOS](https://glabios.org/), that will allow you to start an IBM PC 5150 or XT 5160 machine, run software from a floppy and use a CGA card.  You only really need an IBM system ROM if you want that authentic, nostalgic experience. 
+
+More advanced features such as hard disk support, EGA and VGA will require a the original manufacturer ROM that was present on the respective expansion card. 
+
+## Using ROMs with MartyPC
+
+The easiest thing to do is find a collection of ROMs for the IBM PC and XT and just dump them all into MartyPC's /roms/ folder, and don't worry about what is what. Names aren't important - MartyPC checks the files by hash. MartyPC will pick the best useable set by a priority set in the ROM database - typically, the latest BIOS released will be preferred.
+
+But if you want to specifically controller which ROM set you are using, here's the details:
+
+### IBM PC 5150 ROMS
 
 
 
-## IBM PC 5150 ROMS
 
 One of the following main system BIOS files:
 ```
