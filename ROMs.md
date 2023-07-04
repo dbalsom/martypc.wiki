@@ -28,105 +28,82 @@ More advanced features such as hard disk support, EGA and VGA will require a the
 
 ## Using ROMs with MartyPC
 
-The easiest thing to do is find a collection of ROMs for the IBM PC and XT and just dump them all into MartyPC's /roms/ folder, and don't worry about what is what. Names aren't important - MartyPC checks the files by hash. MartyPC will pick the best useable set by a priority set in the ROM database - typically, the latest BIOS released will be preferred.
+The easiest thing to do is find a collection of ROMs for the IBM PC and XT and just dump them all into MartyPC's /roms/ folder, and don't worry about what is what. Names aren't important - MartyPC checks the files by hash. MartyPC will pick the best useable set by a priority set in the ROM database - typically, the latest BIOS released for the chosen machine type will be preferred.
 
-But if you want to specifically controller which ROM set you are using, here's the details:
+But if you want to specifically controller which ROM set you are using, here's the details.
 
 ### IBM PC 5150 ROMS
 
+Provide one ROM file of the following:
 
+| Description  | Date        | Size | md5sum                           | MZD                                  | 86Box                     |
+|--------------|-------------|------|----------------------------------|--------------------------------------|---------------------------|
+| IBM 5150 U33 | 28 Oct 1982 | 8192 | f453eb2df6daf21ec644d33663d85434 | BIOS_IBM5150_27OCT82_1501476_U33.BIN | ibmpc82\BIOS_5150_27OCT82_U33.BIN |
+| IBM 5150 U33 | 19 Oct 1981 | 8192 | 6a1ed4e3f500d785a01ff4d3e000d79c | BIOS_IBM5150_19OCT81_5700671_U33.BIN | ibmpc\BIOS_5150_19OCT81_U33.BIN |
+| IBM 5150 U33 | 24 Apr 1981 | 8192 | 6338a9808445de12109a2389b71ee2eb | BIOS_IBM5150_24APR81_5700051_U33.BIN | ibmpc\BIOS_5150_24APR81_U33.BIN |
 
+### IBM XT 5160 ROMS
 
-One of the following main system BIOS files:
-```
-    BIOS_IBM5150_27OCT82_1501476_U33.BIN **** preferred ****
-    8,192 bytes
-    md5sum: f453eb2df6daf21ec644d33663d85434
-```
--- or --
-```
-    BIOS_IBM5150_19OCT81_5700671_U33.BIN
-    8,192 bytes
-    md5sum: 6a1ed4e3f500d785a01ff4d3e000d79c
-```
--- or --
-```
-    BIOS_IBM5150_24APR81_5700051_U33.BIN
-    8,192 bytes
-    md5sum: 6338a9808445de12109a2389b71ee2eb
-```
-Optionally, also include one of the BASIC ROMS:
-```
-    basic_v1.rom
-    32,768 bytes
-    md5sum: 2ad31da203a49b504fad3a34af0c719f
-```
--- or --
-```
-    basic_v101.rom
-    32,768 bytes
-    md5sum: eb28f0e8d3f641f2b58a3677b3b998cc
-```
+The XT has two ROM chips that operate in a pair. Provide one pair of any of the following sets:
 
-## IBM XT 5160 ROMS
+* The 09 May 1986 BIOS is the newest, and the recommended set for use with MartyPC:
 
-One of the following main system BIOS file sets:
-```
-    BIOS_5160_09MAY86_U19_62X0819_68X4370_27256_F000.BIN  **** preferred ****
-    32,768 bytes
-    md5sum: f051b4bbc3b60c3a14df94a0e4ee720f
-```
+| Description  | Date        | Size  | md5sum                           | MZD                                  | 86Box                     |
+|--------------|-------------|-------|----------------------------------|--------------------------------------|---------------------------|
+| IBM 5160 U18 | 09 May 1986 | 32768 | 9696472098999c02217bf922786c1f4a | BIOS_5160_08NOV82_U18_1501512.BIN | ibmxt86\BIOS_5160_09MAY86_U18_59X7268_62X0890_27256_F800.BIN |
+| IBM 5160 U19 | 09 May 1986 | 32768 | df9f29de490d7f269a6405df1fed69b7 | BIOS_5160_08NOV82_U19_5000027_27256.BIN | n/a |
 
--- and --
+Optionally, you can use the older 1982 BIOS, but it lacks support for 720KB floppy drives:
 
-```
-    BIOS_5160_09MAY86_U18_59X7268_62X0890_27256_F800.BIN  **** preferred ****
-    32,768 bytes
-    md5sum: 9696472098999c02217bf922786c1f4a
-```
--- or --
+| Description  | Date        | Size  | md5sum                           | MZD                                  | 86Box                     |
+|--------------|-------------|-------|----------------------------------|--------------------------------------|---------------------------|
+| IBM 5160 U18 | 08 Nov 1982 | 32768 | 1a2ac1ae0fe0f7783197e78da8b3126c | BIOS_5160_08NOV82_U18_1501512.BIN    | ibmxt\BIOS_5150_27OCT82_U33.BIN |
+| *IBM 5160 U19 | 08 Nov 1982 | 32768 | e816a89768a1bf4b8d52b454d5c9d1e1 | BIOS_5160_08NOV82_U19_5000027_27256.BIN | n/a |
+| *IBM 5160 U19 | 08 Nov 1982 | 8192 | 69e2bd1d08c893cbf841607c8749d5bd | n/a | BIOS_5160_08NOV82_U19_5000027.BIN |
 
-```
-    BIOS_5160_08NOV82_U18_1501512.BIN
-    32,768 bytes
-    md5sum: 1a2ac1ae0fe0f7783197e78da8b3126c
-```
-   -- and --
-```
-    BIOS_5160_08NOV82_U19_5000027_27256.BIN
-    32,768 bytes 
-    md5sum: e816a89768a1bf4b8d52b454d5c9d1e1
-```
+\* These are images of the same chip, just different sizes. You only need one.
 
-Optionally, also include one of the BASIC ROMS:
+## BASIC ROMs
 
-```
-    basic_v1.rom
-    32,768 bytes
-    md5sum: 2ad31da203a49b504fad3a34af0c719f
-```
+Both the IBM PC and XT had Microsoft Cassette BASIC in ROM. This ROM is also required for early DOS versions of the BASIC interpreter, which took the BASIC in ROM and extended it.
 
--- or --
+You only need to provide one of these.
 
-```
-    basic_v101.rom
-    32,768 bytes
-    md5sum: eb28f0e8d3f641f2b58a3677b3b998cc
-```
+| Description  | Date        | Size | md5sum                           | MZD                                  | 86Box                     |
+|--------------|-------------|------|----------------------------------|--------------------------------------|---------------------------|
+| BASIC C1 | ? | 8192 | 2ac2e97eddb3f344641cdd9dc3747f8e | 5700019.bin | \ibmpc\IBM 5150 - Cassette BASIC version C1.00 - U29 - 5700019.bin |
+| BASIC C1 | ? | 8192 | 8b2a0f2ea97d0adb9c1c834387aad5d9 | 5700027.bin | \ibmpc\IBM 5150 - Cassette BASIC version C1.00 - U30 - 5700027.bin |
+| BASIC C1 | ? | 8192 | 9a3253ad9f1d8213d33e04476e3ed482 | 5700035.bin | \ibmpc\IBM 5150 - Cassette BASIC version C1.00 - U31 - 5700035.bin |
+| BASIC C1 | ? | 8192 | 2686dbc7f261f10d54553c4c5f93a3d5 | 5700043.bin | \ibmpc\IBM 5150 - Cassette BASIC version C1.00 - U32 - 5700043.bin |
+| BASIC C1 | ? | 32768 | 2ad31da203a49b504fad3a34af0c719f | n/a | n/a |
 
-Optionally, an open source BIOS can be used.
+The 5160 optionally came with BASIC V1.1:
 
-If you wish to use a BIOS that MartyPC does not have a built-in definition for, you will need to include it in the `rom-override` section of `martypc.toml`.
-
-If you have more than one valid ROM set in the ROM directory, MartyPC will generally choose the newest compatible ROM set. 
+| Description  | Date        | Size | md5sum                           | MZD                                  | 86Box                     |
+|--------------|-------------|------|----------------------------------|--------------------------------------|---------------------------|
+| BASIC C1.1 | ? | 8192 | 69e2bd1d08c893cbf841607c8749d5bd | 5000019.bin | \ibmpc82\IBM 5150 - Cassette BASIC version C1.10 - U29 - 5000019.bin |
+| BASIC C1.1 | ? | 8192 | 5f85ff5ea352c1ec11b084043fbb549e | 5000021.bin | \ibmpc82\IBM 5150 - Cassette BASIC version C1.10 - U30 - 5000021.bin |
+| BASIC C1.1 | ? | 8192 | 04a285d5dc8d86c60679e8f3c779dcc4 | 5000022.bin | \ibmpc82\IBM 5150 - Cassette BASIC version C1.10 - U31 - 5000022.bin |
+| BASIC C1.1 | ? | 8192 | b086a6980fc5736098269e62b59726ef | 5000023.bin | \ibmpc82\IBM 5150 - Cassette BASIC version C1.10 - U32 - 5000023.bin |
+| BASIC C1.1 | ? |32768 | eb28f0e8d3f641f2b58a3677b3b998cc | n/a | n/a |
 
 ## IBM/Xebec 20MB Fixed Disk Adapter
 
 If you wish to add a hard disk to the IBM XT 5160 machine, you must supply
 the following hard disk controller BIOS:
 
-```
-    IBM_XEBEC_62X0822_1985.BIN
-    4,096 bytes
-    md5sum: 66631d1a095d8d0d54cc917fbdece684
-``` 
+| Description  | Date        | Size | md5sum                           | MZD                                  | 86Box                     |
+|--------------|-------------|------|----------------------------------|--------------------------------------|---------------------------|
+| XEBEC HDC ROM | 1985 | 4096 | 66631d1a095d8d0d54cc917fbdece684 | IBM_XEBEC_62X0822_1985.BIN | /hdd/st506/ibm_xebec_62x0822_1985.bin |
+
+
+## Overriding BIOS Detection
+
+If you wish to use a BIOS that MartyPC does not have a built-in definition for, you will need to include it in the `rom-override` section of `martypc.toml`.  You'll need to know the offset in memory into which to load the BIOS, so this feature is for advanced users. If you find a BIOS revision or version you think should be in MartyPC, please let me know!
+
+
+
+If you have more than one valid ROM set in the ROM directory, MartyPC will generally choose the newest compatible ROM set. 
+
+
+
