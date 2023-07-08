@@ -14,6 +14,8 @@ The appearance of FDISK may change slightly between DOS versions. The screenshot
 
 Press `1` to create a new DOS partition. Press `1` to create a Primary DOS partition. Choose `Y` to create the partition at the maximum size.
 
+If you have an existing partition, you can skip this step.
+
 The system will now reboot:
 
 ![image](https://github.com/dbalsom/martypc/assets/7229541/6f08b97f-2a60-416a-bc99-cc5cad30c450)
