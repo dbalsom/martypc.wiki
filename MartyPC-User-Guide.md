@@ -65,6 +65,9 @@ This is to protect against VHD corruption.
 
 ## Floppy Disks
 
+MartyPC supports floppy raw sector images. These typically have an extension of 
+.IMG or .IMA or .DSK. 
+
 Reading of up to 1.44MB floppy images is possible. The original PC/XT hardware
 only supported 360K/720K floppies, and only the 1986 BIOS revision of the XT
 supported the latter.  
