@@ -72,5 +72,7 @@
 
 * This is likely a BIOS compatibility issue, if you are not using the included GLaBIOS or an IBM BIOS. The game failed to save its registers when calling an interrupt routine, and so relies on specific BIOS behavior not to trample them.
 
+### Prince of Persia is very slow in EGA mode.
 
+* It was on a real 8088, as well. The 16-color EGA modes are planar and require a lot more work out of the CPU than the CGA or even the VGA modes did.
 
