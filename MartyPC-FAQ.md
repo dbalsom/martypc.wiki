@@ -44,6 +44,15 @@
 * Newer versions of ctmouse are not compatible with the 8088 or CGA. An old copy of the Microsoft mouse drivers is ideal. If I can find an older version of ctmouse that works well with MartyPC I will bundle it with the distribution.
 * If the mouse cursor feels off, I apologize. There's no standard way to really map host mouse movement to virtual mouse movement, and there is certainly room for improvement here.
 
+## Display Issues
+
+### The menu bar is displayed, but there is no emulated picture. 
+
+* This indicates a problem with running the display scaler shader. 
+  * If you are on Windows 10 or higher, you can try setting the following environment variable: `WGPU_BACKEND=dx12`. 
+  * If you are on Windows 7 or Linux, or the above didn't work, set this to `WGPU_BACKEND=opengl`. 
+  * If you are on MacOS, there are no other backends you can select. Please open an issue so I can look into it.
+
 ### Text is illegible when using a Composite Monitor.
 
 * This is expected, in an 80 column text mode (default). This is part of the reason that PCs had a '40 column' text mode, so you could actually read it. There was a DIP switch on the IBM PC that could control whether the PC booted into 40 column or 80 column mode by default, and you were probably expected to set it to 40 column mode if you had such a monitor. You can enter 40 column mode by typing `mode 40` at the command prompt.
@@ -52,7 +61,7 @@
 
 ### The cursor doesn't change when moving into the window.
 
-* MartyPC - or more specifically the windowing toolkit it was built on - needs to know about your system's installed icon theme. You can specify the theme to use by setting the environment variable XCURSOR_THEME.
+* MartyPC - or more specifically the windowing toolkit it was built on - needs to know about your system's installed icon theme. You can specify the theme to use by setting the environment variable `XCURSOR_THEME`.
 * To tell what theme you are using, you can install 'gnome-tweaks' via your package manager. 
   * On Ubuntu 23, the cursor theme is `Yaru`. On many other systems, the default is `Adwaita`.
 * Why do you have to set this manually?
@@ -62,7 +71,7 @@
 
 ### I'm running the 8088MPH demo, but it doesn't look right / the 1024 color trick doesn't work.
 
-* This demo requires the use of a Composite monitor. Select Composite Monitor from Options -> Display.
+* This demo requires the use of a Composite monitor. Check Composite Monitor from the Display menu.
 
 ### Infocom titles don't display correctly!
 
@@ -76,3 +85,6 @@
 
 * It was on a real 8088, as well. The 16-color EGA modes are planar and require a lot more work out of the CPU than the CGA or even the VGA modes did.
 
+### How do I run Windows 3.0 in EGA (or VGA) mode?
+
+* The drivers included with Windows 3.0 required a CPU that supported the 80186 instruction set. Windows 3.0 drivers patched for the 8088 can be found on the VCF forums or VOGONS.
