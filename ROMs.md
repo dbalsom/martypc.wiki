@@ -96,6 +96,16 @@ the following hard disk controller BIOS:
 |--------------|-------------|------|----------------------------------|--------------------------------------|---------------------------|
 | XEBEC HDC ROM | 1985 | 4096 | 66631d1a095d8d0d54cc917fbdece684 | IBM_XEBEC_62X0822_1985.BIN | /hdd/st506/ibm_xebec_62x0822_1985.bin |
 
+## IBM Enhanced Graphics Adapter (EGA)
+
+MartyPC supports the IBM EGA adapter as of 0.2.0. To use the EGA card you will need an EGA video BIOS ROM.
+
+| Description  | Date        | Size | md5sum                           | MZD                                  | 86Box                     |
+|--------------|-------------|------|----------------------------------|--------------------------------------|---------------------------|
+| EGA ROM | 1984 | 16384 | 0636f46316f3e15cb287ce3da6ba43a1 | ibm_6277356_ega_card_u44_27128.bin | see other* |
+| EGA ROM | 1984 | 16384 | 528455ed0b701722c166c6536ba4ff46 | see other* | /video/ega/ibm_6277356_ega_card_u44_27128.bin |
+
+* The IBM EGA ROM is in reversed-order on the hardware ROM chip. Some images have reversed the dumped ROM.
 
 ## Creating ROM Definitions
 
