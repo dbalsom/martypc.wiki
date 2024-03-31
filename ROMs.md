@@ -2,7 +2,7 @@
 
 ## Why do we need ROMs anyway?
 
-On the PC, at least, a ROM file typically represents code stored on a chip socketed onto a hardware component, whether it was the motherboard or an expansion card. The main system ROM or ROMs comprise the system's BIOS (Basic Input/Output Set), which is basically the low-level operating system of the PC. The BIOS is responsible for testing and initializing the system hardware, expansion cards, and ultimately booting from a floppy or hard disk. At a bare minimum, you need a BIOS ROM for the system to do anything useful.
+On the PC at least, a ROM file typically represents code stored on a chip socketed onto a hardware component, whether it was the motherboard or an expansion card. The main system ROM or ROMs comprise the system's BIOS (Basic Input/Output Set), which is basically the low-level operating system of the PC. The BIOS is responsible for testing and initializing the system hardware, expansion cards, and ultimately booting from a floppy or hard disk. At a bare minimum, you need a BIOS ROM for the system to do anything useful.
 
 Since MartyPC is a low-level emulator, it doesn't attempt to implement functionality the BIOS performs - therefore, you need to provide an appropriate BIOS for MartyPC to use.
 
@@ -16,7 +16,7 @@ Yes, that's true. Respected emulators like Hampa Hug's [PCE](http://www.hampa.ch
 
 So why do I make my users jump through hoops? Distribution of ROMs is a touchy subject in the emulator development community, but it's generally frowned upon to request or provide ROMs on development forums and chat rooms. This is perhaps more understandable on console systems where a ROM typically represents a commercial video game, but I'm following the same protocol.
 
-There's of course a huge ethical difference between using a 40 year old system ROM to experience what a retro computer was like, vs pirating the latest Nintendo Switch game for use on [Yuzu](https://github.com/yuzu-emu/yuzu). But legally, there's not much distinction. In the former case, however, the damages could be provably be $0, so that's why no lawyers get involved.
+There's of course a huge ethical difference between using a 40 year old system ROM to experience what a retro computer was like, vs pirating the latest Nintendo Switch game for use on [Yuzu](https://www.wired.com/story/nintendo-switch-emulator-yuzu-lawsuit-24-million-dollar-settlement/). But legally, there's not much distinction. In the former case, however, the damages could be provably be $0, so that's why no lawyers get involved.
 
 Still, the fact that others are happily hosting ROMs is just another reason I don't need to get involved. You know where to find them; if you didn't notice, I just provided all the links you need.
 
@@ -28,9 +28,9 @@ More advanced features such as hard disk support, EGA and VGA will require the o
 
 ## Using ROMs with MartyPC
 
-The easiest thing to do is find a collection of ROMs for the IBM PC and XT and just dump them all into MartyPC's /roms/ folder, and don't worry about what is what. Names aren't important - MartyPC checks the files by hash. MartyPC will pick the best useable set by a priority set in the ROM database - typically, the latest BIOS released for the chosen machine type will be preferred.
+The easiest thing to do is find a collection of ROMs for the IBM PC and XT and just dump them all into MartyPC's /roms/ folder, and don't worry about what is what. Names aren't important - MartyPC checks the files by hash. MartyPC will scan through the entire directory tree under /roms/ and will generally pick the best useable set - typically, the last BIOS released for the chosen machine type.
 
-But if you want to specifically controller which ROM set you are using, here's the details.
+If you're still unsure, or want the specific details, here they are.
 
 ### IBM PC 5150 ROMS
 
@@ -97,13 +97,13 @@ the following hard disk controller BIOS:
 | XEBEC HDC ROM | 1985 | 4096 | 66631d1a095d8d0d54cc917fbdece684 | IBM_XEBEC_62X0822_1985.BIN | /hdd/st506/ibm_xebec_62x0822_1985.bin |
 
 
-## Overriding BIOS Detection
+## Creating ROM Definitions
 
-If you wish to use a BIOS that MartyPC does not have a built-in definition for, you will need to include it in the `rom-override` section of `martypc.toml`.  You'll need to know the offset in memory into which to load the BIOS, so this feature is for advanced users. If you find a BIOS revision or version you think should be in MartyPC, please let me know!
+If you wish to use a ROM that MartyPC does not have a definition for, you can create a new ROM definition. This is useful if you want to experiment with or develop your own ROM images.
+
+See the [ROM Definition Guide](https://github.com/dbalsom/martypc/wiki/ROM-Definitions) for more information.
 
 
-
-If you have more than one valid ROM set in the ROM directory, MartyPC will generally choose the newest compatible ROM set. 
 
 
 
