@@ -39,11 +39,13 @@ How you install them depends on your particular distribution.
     * `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
     * Proceed with defaults to install Rust in your home directory
   * Open a new shell to set new environment variables
-  * Install the following development dependencies with `sudo apt install [packagename]`
+  * Ensure the following development dependencies are installed with `sudo apt install [packagename]`
     * `pkg-config`
     * `libasound2-dev`
     * `libudev-dev`
     * `libc-dev`
+    * `libx11-dev`
+      * This dependency is required for hardware accelerated OpenGl!
   * `cd` to an appropriate directory 
   * Clone the martypc repo
     * `git clone https://github.com/dbalsom/martypc.git`
