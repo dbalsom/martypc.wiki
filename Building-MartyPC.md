@@ -25,7 +25,7 @@ Next, make sure you have git installed. If you need to install it, you can use y
 Building for Linux follows the same basic process, but you must have several development dependencies installed.
 How you install them depends on your particular distribution.
 
-#### Building on Ubuntu 23
+#### Building on Ubuntu 23 / Linux Mint 21
 
 * Assuming a minimal install:
 
