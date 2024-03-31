@@ -43,6 +43,7 @@ How you install them depends on your particular distribution.
     * `pkg-config`
     * `libasound2-dev`
     * `libudev-dev`
+    * `libc-dev`
   * `cd` to an appropriate directory 
   * Clone the martypc repo
     * `git clone https://github.com/dbalsom/martypc.git`
