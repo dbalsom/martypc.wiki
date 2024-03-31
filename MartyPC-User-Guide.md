@@ -16,9 +16,9 @@ MartyPC reads the file `martypc.toml` to determine its configuration. [TOML](htt
 One of the first options you may wish to change is to choose a different machine configuration or configuration overlay. 
 Under the `[machine]` header, you can select a base configuration by setting the `config_name` key to the appropriate string.  For example,  `config_name = "ibm5160"` will select a base model IBM XT 5160. 
 
-`ibm5160_hdd` will specify a IBM XT with a hard disk controller. You will need to provide the appropriate Xebec HDC ROM file or this configuration cannot be run.
+`config_name = "ibm5160_hdd"` will specify a IBM XT with a hard disk controller. You will need to provide the appropriate Xebec HDC ROM file or this configuration cannot be run.
 
-I recommend the XT model type, unless you are just curious about the 5150 for historical reasons. The hardware between the 5150 and 5160 was nearly identical. The 5160 can run all software that the 5150 can, including any demos you may be interested in seeing.
+I generally recommend the IBM 5160 configuration, unless you are just curious about the 5150 for historical reasons. The basic hardware between the 5150 and 5160 was nearly identical, but the BIOS was improved. The 5160 can run all software that the 5150 can, including any demos you may be interested in seeing.
 
 More information on the format of the MartyPC configuration file can be found [here](https://github.com/dbalsom/martypc/wiki/The-MartyPC-Configuration-File:-martypc.toml).
 
@@ -27,8 +27,8 @@ More information on the format of the MartyPC configuration file can be found [h
 MartyPC by default is a GUI application, but it will print some messages on the 
 command line which may be useful.
 
-**If MartyPC doesn't appear to run or it closes immediately, run it from the command**
-**line so you can view any error messages that might be output.**
+> **If MartyPC doesn't appear to run or it closes immediately, run it from the command**
+  **line so you can view any error messages that might be output.**
 
 MartyPC's graphical display and GUI is hardware accelerated. It may have poor performance when run
 remotely via RDP, under virtualization such as VMWare Workstation or VirtualBox, or using a low-powered integrated adapter. The Performance view in the Emulator menu can tell you if you are running less than 60fps or if the emulated CPU is running less than 4.77Mhz. Please include a screenshot of the Performance window if you open any issues related to performance of the emulator.
@@ -46,10 +46,14 @@ Separate, original IBM ROMs are required for hard disk, EGA or VGA support.
 You must add the Xebec adapter ROM to be able to use a hard disk. If you select a machine configuration
 containing a hard disk controller and do not have the corresponding ROM, MartyPC will not start.
 
-MartyPC uses VHD (Virtual Hard Disk) files for its hard disk images. Due to the specific drive types 
-required by the emulated hard disk controller, you must create a VHD compatible with MartyPC from the 
-Media menu. Only one size is currently supported - just give it a name and it will be created in the 
-'/media/hdd' directory. 
+MartyPC uses VHD (Virtual Hard Disk) files for its hard disk images. A blank VHD image is included 
+with the distribution. It will need to be partitioned and formatted with the OS of your choice.
+Most DOS installation floppies can handle this for you.
+
+Due to the specific drive types required by the emulated hard disk controller, you must create compatible VHDs 
+from within MartyPC via the Media menu. 
+
+Only one size is currently supported - just give it a name and it will be created in the '/media/hdd' directory. 
 
 Once you've created a VHD and mounted it, you'll need to partition the drive and format it. The easiest
 way to do this is to run one of the DOS distribution setup programs which can handle this for you. For 
@@ -100,7 +104,12 @@ machine. It doesn't matter which input box you use, F10 and F11 will be
 recognized globally as step and step over. This is a bit awkward, but it is tricky sharing
 the same keyboard with both the guest PC and user interface.
 
-Control-F10 will capture the mouse. Press Control-F10 again to release the mouse cursor. 
+* Control-F10 will capture the mouse. Press Control-F10 again to release the mouse cursor. 
+* Control-F12 will reset the machine.
+* Control-Enter will toggle the current window to fullscreen and back.
+
+You can configure various hotkeys to your liking by editing the `hotkeys` entry under the
+`[emulator.input]` section of `martypc.toml`.
 
 [Proceed to the MartyPC FAQ](https://github.com/dbalsom/martypc/wiki/MartyPC-FAQ)
 
