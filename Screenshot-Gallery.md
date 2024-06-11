@@ -57,3 +57,9 @@ Windows 3.0 can run in EGA mode with a patched driver:
 
 ![screenshot060](https://github.com/dbalsom/martypc/assets/7229541/2c72c637-8e52-4247-8197-e60534ae1648)
 ![screenshot058](https://github.com/dbalsom/martypc/assets/7229541/7676f7b7-8a3b-4c2e-989e-d4fa2673afbd)
+
+# Tandy Graphics
+
+The Tandy Video Gate Array's 16-color mode is supported:
+![screenshot193](https://github.com/dbalsom/martypc/assets/7229541/68560688-71fa-43c1-8149-493b208ae894)
+
