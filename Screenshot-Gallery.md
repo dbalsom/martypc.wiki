@@ -23,6 +23,12 @@ Full composite artifact color emulation is included courtesy of reenigne's excel
 ![screenshot086](https://github.com/dbalsom/martypc/assets/7229541/e3a9a24a-2277-42d4-bb18-3106e7a1c568)
 ![screenshot084](https://github.com/dbalsom/martypc/assets/7229541/d4664b22-0559-4f55-8785-b6bbac41d7a5)
 
+# DOS Hercules
+
+![image](https://github.com/dbalsom/martypc/assets/7229541/1ad494b7-7d02-45a8-b84f-daa19e0b52a0)
+
+You can play many titles that support Hercules graphics modes, like Sierra adventure games.
+
 # DOS EGA Games
 
 Commander Keen titles work well:
