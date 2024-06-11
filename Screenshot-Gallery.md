@@ -1,6 +1,6 @@
 These screenshots are not aspect-corrected, so that they represent the pixel-accurate output of the emulator.
 
-# DOS CGA Games
+# CGA
 
 Full overscan support for CGA/EGA allows you to experience the thrill of holding your breath (AlleyCat):
 
@@ -23,13 +23,13 @@ Full composite artifact color emulation is included courtesy of reenigne's excel
 ![screenshot086](https://github.com/dbalsom/martypc/assets/7229541/e3a9a24a-2277-42d4-bb18-3106e7a1c568)
 ![screenshot084](https://github.com/dbalsom/martypc/assets/7229541/d4664b22-0559-4f55-8785-b6bbac41d7a5)
 
-# DOS Hercules
+# Hercules
 
 ![image](https://github.com/dbalsom/martypc/assets/7229541/1ad494b7-7d02-45a8-b84f-daa19e0b52a0)
 
 You can play many titles that support Hercules graphics modes, like Sierra adventure games.
 
-# DOS EGA Games
+# EGA
 
 Commander Keen titles work well:
 
@@ -47,8 +47,6 @@ Many EGA titles will more or less run on an 8088, but you may want to enable tur
 
 ![screenshot100](https://github.com/dbalsom/martypc/assets/7229541/1c019b13-201c-449c-8a3d-2e13057189d2)
 
-# DOS EGA Misc
-
 The EGA's programmable fonts are supported:
 
 ![screenshot105](https://github.com/dbalsom/martypc/assets/7229541/be4b6d58-7ad4-4fdf-b37c-0ac53ea16d5e)
@@ -58,7 +56,7 @@ Windows 3.0 can run in EGA mode with a patched driver:
 ![screenshot060](https://github.com/dbalsom/martypc/assets/7229541/2c72c637-8e52-4247-8197-e60534ae1648)
 ![screenshot058](https://github.com/dbalsom/martypc/assets/7229541/7676f7b7-8a3b-4c2e-989e-d4fa2673afbd)
 
-# Tandy Graphics
+# Tandy
 
 The Tandy Video Gate Array's 16-color mode is supported:
 ![screenshot193](https://github.com/dbalsom/martypc/assets/7229541/68560688-71fa-43c1-8149-493b208ae894)
