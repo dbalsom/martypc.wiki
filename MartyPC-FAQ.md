@@ -27,7 +27,9 @@
 
 ### Q: I have a DOS program 'frodo.com', how do I run it?
 
-* You'll need to copy the file into a floppy disk image using a tool such as [WinImage](https://www.winimage.com/download.htm), then load the floppy disk into the drive and either run the file from A: or copy it to your hard drive. Alternatively, on Windows, you can mount your VHD hard disk image if you as a drive letter and copy files into it. Eventually I would like to build a better solution for this into MartyPC, but for now it you must work with disk images.
+* **MartyPC 0.2.2 or earlier:** You'll need to copy file(s) into a floppy disk image using a tool such as [WinImage](https://www.winimage.com/download.htm), then load the floppy disk into the drive and either run the file from A: or copy it to your hard drive. Alternatively, on Windows, you can mount your VHD hard disk image if you as a drive letter and copy files into it. 
+
+* **MartyPC 0.3.0:** creating a disk image is no longer a required step. You can place files in a subdirectory under `/mount/floppies/`, or add files to a ZIP file and place it in `/media/floppies`. 
 
 ### Q: Can I use my hard disk image from PCem/86Box?
 
