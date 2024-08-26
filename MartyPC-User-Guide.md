@@ -6,8 +6,10 @@ initially, but here are some basic instructions and tips.
 
 ## Current Release Notes
 
-The current release version of MartyPC is **0.2.0**. 
+The current release version of MartyPC is **0.2.2**. 
 This version of MartyPC supports CGA and EGA graphics. VGA support is planned.
+
+The next release of MartyPC will be **0.3.0**.
 
 ## Configuring MartyPC
 
@@ -28,16 +30,18 @@ MartyPC by default is a GUI application, but it will print some messages on the
 command line which may be useful.
 
 > **If MartyPC doesn't appear to run or it closes immediately, run it from the command**
-  **line so you can view any error messages that might be output.**
+  **line so you can view any error messages that might be output. The most common cause of MartyPC failing to start is a lack of required ROM files.**
 
 MartyPC's graphical display and GUI is hardware accelerated. It may have poor performance when run
 remotely via RDP, under virtualization such as VMWare Workstation or VirtualBox, or using a low-powered integrated adapter. The Performance view in the Emulator menu can tell you if you are running less than 60fps or if the emulated CPU is running less than 4.77Mhz. Please include a screenshot of the Performance window if you open any issues related to performance of the emulator.
 
+See the [FAQ section](https://github.com/dbalsom/martypc/wiki/MartyPC-FAQ#the-menu-bar-is-displayed-but-there-is-no-emulated-picture) for some work-arounds for common graphical display issues.
+
 ## ROMS
 
-MartyPC requires some ROMs for full functionality - please see the [ROMS section](https://github.com/dbalsom/martypc/wiki/ROMs) for more information about what is required. 
+MartyPC requires some ROM files for full functionality - please see the [ROMS section](https://github.com/dbalsom/martypc/wiki/ROMs) for more information about what is required. 
 
-An open-source XT BIOS, [GLaBIOS](https://glabios.org/) is provided with the distribution, so you don't need to hunt anything down for basic functionality. This BIOS is very compatible with legacy hardware and software, but you may wish to substitute an authentic IBM BIOS for that nostalgic experience. If you wish to prioritize original ROMs over their modern replacements, you can set the configuration parameter `prefer_oem` to `true`.
+An open-source XT BIOS, [GLaBIOS](https://glabios.org/) is provided with the distribution, so you don't need to hunt anything down to run a basic, XT-compatible machine. This BIOS is very compatible with legacy hardware and software, but you may wish to substitute an authentic original IBM BIOS for that nostalgic experience. If you have both sets of ROMs and wish to prioritize the original OEM ROMs over their modern equivalents, you can set the configuration parameter `prefer_oem` to `true`.
 
 Separate, original IBM ROMs are required for hard disk, EGA or VGA support.
 
@@ -73,17 +77,14 @@ This is to protect against VHD corruption.
 
 ## Floppy Disks
 
-MartyPC supports floppy raw sector images. These typically have an extension of .IMG or .IMA or .DSK. 
+For information on working with floppy disk images, see [this section of the wiki](https://github.com/dbalsom/martypc/wiki/Floppy-Support-%E2%80%90-Working-With-Disk-Images).
 
-Reading of up to 1.44MB floppy images is possible. The original PC/XT hardware only supported
-360K/720K floppies, and only the 1986 BIOS revision of the XT supported the latter.  
+When working with floppies, it's important to be aware of the hardware and BIOS limitations of the time. Certain machines only supported certain floppy drive types. The original PC/XT only supported 360K/720K floppies, and only the 1986 BIOS revision of the XT supported the latter. The 1986 BIOS also included partial support for 1.2MB, high-density 5.25" drives. The included version of GLaBIOS has limited support for 720K floppies.
 
-You will find that if you format a disk, the resulting capacity will be 360k. I would recommend 
-creating formatted diskettes using an external tool such as 
-[WinImage](https://www.winimage.com/download.htm).
+It is possible by modifying machine configurations to outfit a machine with a drive type that the machine will not properly function with. You'll need to do your research before assuming there is a bug in the emulator.
 
-This will be addressed in a future release, but on an XT machine without an alternate BIOS you will
-only ever be able to format 720k diskettes.
+When using a BIOS version that did not support 720K disks, you may find that you can read a 720K disk fine. But if you format the disk, the resulting capacity will be 360k. You can create blank, formatted disks of a specified size within the Media menu as a work around.
+
 
 ## DOS
 
