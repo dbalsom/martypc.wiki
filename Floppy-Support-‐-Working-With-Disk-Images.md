@@ -5,7 +5,7 @@
 MartyPC supports three basic image types, raw sector disk images, sector-based images, and bitstream-level images. 
 
 ### Raw Sector Images
-* File extensions: IMG, IMA, DSK, etc.
+* File extensions: `IMG`, `IMA`, `DSK`, etc.
 * Raw sector images are ubiquitous, easily the most common type of disk image used with PC emulators. These files
   simply contain raw sectors in order, which are all assumed to be exactly 512 bytes. No header is present, but the
   layout of the disk can generally be determined by the file size.
@@ -13,7 +13,8 @@ MartyPC supports three basic image types, raw sector disk images, sector-based i
   images are very convenient and simple if working with non-copy-protected images.
 * MartyPC can save the currently loaded disk image to IMG format, although data loss may occur if the disk contains
   non-standard layout, formats, or disk metadata.
-
+* `IMZ` files created by the popular WinImage tool are simply ZIP files containing a single IMA raw image file.
+  These are also supported.
 
 ### Sector-Based Disk Images
 
@@ -21,10 +22,10 @@ Sector-based images encode byte data for each sector, typically with metadata ab
 data CRC status. These images can support many copy-protected titles, but may fail to encode more advanced protections,
 sometimes produce impossible track encodings, and are not ideal for archival purposes or research.
 
-* **ImageDisk** (IMD)
+* **ImageDisk** (`IMD`)
     * ImageDisk is a format developed by Dave Dunfield as an open alternative to TeleDisk format images, although it
       has some limitations.
-* **Teledisk** (TD0)
+* **Teledisk** (`TD0`)
     * A disk image format used by Sydex TELEDISK, an early commercial disk-copying program.
     * No official documentation exists, however Dave Dunfield published notes on the disk format and the format is
       supported by a number of tools and emulators.
@@ -32,7 +33,7 @@ sometimes produce impossible track encodings, and are not ideal for archival pur
       with LZHUF compression. Version 1.x images may use a custom LZW implementation instead.
     * fluxfox currently only supports Version 2.x Teledisk images. It uses LZHUF decompression code from
       [retrocompressor](https://github.com/dfgordon/retrocompressor) by [dfgordon](https://github.com/dfgordon).
-* **PCE Sector Image** (PSI)
+* **PCE Sector Image** (`PSI`)
     * One of several image formats developed by Hampa Hug for use with his emulator,  [PCE](http://www.hampa.ch/pce/).
       A flexible format based on RIFF-like data chunks.
 
@@ -42,19 +43,26 @@ Bitstream images store the low-level FM or MFM encoded bit stream of each track 
 can encode most protection types seen on the PC, given the appropriate metadata (weak and damaged bits), but are more
 complex than sector images to manipulate and write back to.
 
-* **PCE Raw Image** (PRI)
+* **PCE Raw Image** (`PRI`)
     * One of several image formats developed by Hampa Hug for use with his emulator, [PCE](http://www.hampa.ch/pce/).
       Along with track bitstream data, PRI supports weak bit masks.
-* **MFM Bitstream Image** (MFM)
+* **MFM Bitstream Image** (`MFM`)
     * A bitstream format created for use with the HxC drive emulation software.
     * Only MFM-encoded track data is included. There is no support for weak bits or other metadata.
-* **HFE Bitstream Image** (HFE)
+* **HFE Bitstream Image** (`HFE`)
     * Another format associated with the HxC software, HFE is also a bitstream container, however unlike MFM it supports
       multiple encoding types. There are several versions of HFE supported by HxC, HFEv3 being the newest, however the
       format is still considered experimental and not finalized. MartyPC can read 'plain' v1 HFE files.
-* **86Box Floppy Image** (86F)
+* **86Box Floppy Image** (`86F`)
     * A format designed around the internal representation of disks in the 86Box emulator. Bitstream based and flexible
       in terms of per-track parameters, it also allows exact encoding of bitcell length to support track wrapping.
+
+### Zip Files
+
+ * Not a disk image per-se, but MartyPC has support for ZIP files containing a single disk image. The image will be 
+   extracted and mounted. This is the basis for `IMZ` support.
+ * If multiple files are present in a ZIP container, MartyPC will instead attempt to build a standard disk image 
+   containing a FAT filesystem from the contents of the ZIP file. See the page on Image Mounting for more details.
 
 ## Loading Disk Images
 
@@ -74,8 +82,8 @@ or extraction of FAT filesystems.
 
 If you wish to preserve functionality of a modified disk image, the following formats are suggested:
 
- * Bitstream Images: 86F
- * Sector Images: PSI
+ * Bitstream Images: `86F`
+ * Sector Images: `PSI`
 
 ## Analyzing Disk Images
 
