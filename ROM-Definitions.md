@@ -58,11 +58,11 @@ Checkpoints are implemented with memory flags so are fairly
 performant to set, although obviously hitting one has a 
 performance hit if they are logged.
 
-There are five defined 'levels', roughly analagous to Rust log levels:
+There are five defined 'levels', roughly analogous to Rust log levels:
 ```
 0 - Error.  Intended for checkpoints you should never reach.
             Will be logged as an Error.
-1 - Warning Intended for checkpoints you with to alert on. Will
+1 - Warning Intended for checkpoints you wish to alert on. Will
             be logged as a Warning.
 2 - Debug   Checkpoints you want to see normally but nothing
             special, just passing through. Will be logged as
