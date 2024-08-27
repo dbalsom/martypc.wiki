@@ -2,7 +2,7 @@
 
 ## Image Types
 
-MartyPC supports three basic image types, raw sector disk images, sector-based images, and bitstream-level images. 
+MartyPC supports three basic image types, raw sector disk images, advanced sector-based images, and bitstream-level images. 
 
 ### Raw Sector Images
 * File extensions: `IMG`, `IMA`, `DSK`, etc.
@@ -16,7 +16,7 @@ MartyPC supports three basic image types, raw sector disk images, sector-based i
 * `IMZ` files created by the popular WinImage tool are simply ZIP files containing a single IMA raw image file.
   These are also supported.
 
-### Sector-Based Disk Images
+### Advanced Sector-Based Disk Images
 
 Sector-based images encode byte data for each sector, typically with metadata about the sector's id markers and
 data CRC status. These images can support many copy-protected titles, but may fail to encode more advanced protections,
