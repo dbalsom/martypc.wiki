@@ -4,7 +4,13 @@ It may be possible to build on other platforms; please consider contributing ins
 
 ## All Targets
 
-The first step to building MartyPC is installing Rust on your system. Visit [the installation instructions at rust-lang.org](https://www.rust-lang.org/tools/install) and follow the instructions for installing Rust for your platform.
+The first step to building MartyPC is installing Rust on your system. Visit [the installation instructions at rust-lang.org](https://www.rust-lang.org/tools/install) and follow the instructions for installing Rust via `rustup` for your platform.
+
+MartyPC uses the `nightly` toolchain. Switch to nightly with the command: `rustup default nightly`
+
+You can switch back to the stable toolchain with `rustup default stable` if you need to.
+
+If you are getting build errors, make sure you have updated recently via `rustup update`.
 
 Next, make sure you have git installed. If you need to install it, you can use your system's package manager, or [install Git directly.](https://git-scm.com/downloads)
 
@@ -53,7 +59,6 @@ How you install them depends on your particular distribution.
   * Build MartyPC!
     * `cargo run -r`
   
-
 ### Building for MacOS
 * Open a Terminal window
 * `cd` to an appropriate directory
@@ -61,6 +66,18 @@ How you install them depends on your particular distribution.
     * `git clone https://github.com/dbalsom/martypc.git`
 * `cd` into the /install directory in the newly cloned repository
 * type `cargo run -r --features ega` (features may vary - see Cargo.toml for a list)
+
+## Building for Web (native wasm target)
+
+* Ensure you have the wasm-unknown-unknown target installed. You can do so with the command `rustup target add wasm32-unknown-unknown`
+* Build a front-end that supports wasm, such as `martypc_eframe`.
+    * `cd` into the `/frontends/martypc_eframe` directory.  
+    * Type `trunk build` to build.
+
+## Building for Web (emscripten target) - !! Work in progress !!
+
+# Ensure you have the wasm-unknown-emscripten target installed. You can do so with the command `rustup target add wasm32-unknown-emscripten`
+* Build a front-end that supports wasm, such as `martypc_eframe`.
 
 ### Contributing to MartyPC
 * IDEs
