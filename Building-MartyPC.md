@@ -40,7 +40,7 @@ How you install them depends on your particular distribution.
   * Install curl
     * `sudo apt install curl`
   * Install build tools
-    * `sudo apt build-essential`
+    * `sudo apt install build-essential`
   * Run the command from the install page linked above. As of this writing, it is:
     * `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
     * Proceed with defaults to install Rust in your home directory
@@ -52,6 +52,8 @@ How you install them depends on your particular distribution.
     * `libc-dev`
     * `libx11-dev`
       * This dependency is required for hardware accelerated OpenGl!
+    * `libclang-dev`
+      * This dependency is required for building the `opl` feature
   * `cd` to an appropriate directory 
   * Clone the martypc repo
     * `git clone https://github.com/dbalsom/martypc.git`
