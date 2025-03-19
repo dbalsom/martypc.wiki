@@ -35,17 +35,18 @@ How you install them depends on your particular distribution.
 
 * Assuming a minimal install:
 
-  * Install git
-    * `sudo apt install git`
-  * Install curl
-    * `sudo apt install curl`
-  * Install build tools
-    * `sudo apt install build-essential`
+  * Install git, curl, and build tools 
+    * `sudo apt install git curl build-essential`
   * Run the command from the install page linked above. As of this writing, it is:
     * `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
-    * Proceed with defaults to install Rust in your home directory
+      * Select option `2)` to customize installation
+      * Hit enter for `Default host triple?`
+      * Hit enter for `Profile`
+      * Enter `Y` for `Modify PATH variable?`
+      * Back at the menu, hit enter to begin installation
+      * Type `nightly` for Default toolchain
   * Open a new shell to set new environment variables
-  * Ensure the following development dependencies are installed with `sudo apt install [packagename]`
+  * Ensure the following development dependencies are installed with `sudo apt install [packagename1] [packagename2]`
     * `pkg-config`
     * `libasound2-dev`
     * `libudev-dev`
@@ -53,14 +54,24 @@ How you install them depends on your particular distribution.
     * `libx11-dev`
       * This dependency is required for hardware accelerated OpenGl!
     * `libclang-dev`
-      * This dependency is required for building the `opl` feature
-  * `cd` to an appropriate directory 
-  * Clone the martypc repo
+      * This dependency is required for building the `opl` feature (for Adlib emulation)
+  * `cd` to an appropriate directory for building MartyPC
+  * Clone the MartyPC repo
     * `git clone https://github.com/dbalsom/martypc.git`
-  * `cd martypc/install`
+  * `cd` into the install directory
+    * `cd martypc/install`
   * Build MartyPC!
     * `cargo run -r`
-  
+  * If you wish to run MartyPC outside of Cargo, copy the `martypc` executable from the `/target/release` directory into `/install`. You can then execute `martypc` directly. `martypc` must be run in the install directory to find the configuration files and other resources it needs.
+
+#### Profiling on Linux
+* Install cargo-flamegraph
+  * `cargo install flamegraph`
+* Profiling the core:
+  * `cd` to install directory
+  * `cargo flamegraph -p martypc_headless -- --benchmark-mode`
+  * A `flamegraph.svg` should be produced
+
 ### Building for MacOS
 * Open a Terminal window
 * `cd` to an appropriate directory
@@ -69,17 +80,15 @@ How you install them depends on your particular distribution.
 * `cd` into the /install directory in the newly cloned repository
 * type `cargo run -r --features ega` (features may vary - see Cargo.toml for a list)
 
-## Building for Web (native wasm target)
+### Building for Web
 
-* Ensure you have the wasm-unknown-unknown target installed. You can do so with the command `rustup target add wasm32-unknown-unknown`
+* Ensure you have the wasm-unknown-unknown target installed. You can do so with the command:
+  * `rustup target add wasm32-unknown-unknown`
+* Install the `trunk` build tool
+  * `cargo install trunk`
 * Build a front-end that supports wasm, such as `martypc_eframe`.
-    * `cd` into the `/frontends/martypc_eframe` directory.  
-    * Type `trunk build` to build.
-
-## Building for Web (emscripten target) - !! Work in progress !!
-
-# Ensure you have the wasm-unknown-emscripten target installed. You can do so with the command `rustup target add wasm32-unknown-emscripten`
-* Build a front-end that supports wasm, such as `martypc_eframe`.
+  * `cd` into the `crates/binaries/martypc_eframe` directory.  
+  * Type `trunk build` to build.
 
 ### Contributing to MartyPC
 * IDEs
