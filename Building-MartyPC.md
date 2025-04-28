@@ -1,6 +1,11 @@
-The MartyPC Desktop frontend can be built targeting Windows, Linux, and MacOS
+The MartyPC Desktop frontend can be built targeting Windows, Linux, and MacOS. It may be possible to build on other platforms; please consider contributing instructions if you do.
 
-It may be possible to build on other platforms; please consider contributing instructions if you do.
+## Automated Builds
+You may not have to compile from source to get the latest version of MartyPC. Automated builds are available via Github Actions - see the [using Nightly Builds](https://github.com/dbalsom/martypc/wiki/Using-Nightly-Builds]) page for info on how to download one.
+
+
+
+If you still want to build from source, read on:
 
 ## All Targets
 
