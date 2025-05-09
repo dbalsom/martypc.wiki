@@ -53,10 +53,8 @@ The 09 May 1986 BIOS is the newest, and the recommended set for use with MartyPC
 
 ## BASIC ROMS
 
- - Both the IBM PC and XT had Microsoft Cassette BASIC in ROM. This ROM is also required for early DOS versions of the BASIC interpreter, which took the BASIC in ROM and extended it.
-
- - If you use the recommended IBM XT ROM, BASIC is included.
-
+ - The BASIC ROM is optional on the IBM PC. The BASIC ROM is required for early DOS versions of the BASIC interpreter, which took the BASIC in ROM and extended it.
+ - The IBM XT ROM includes BASIC by default. You do not need to source a separate BASIC ROM if using the IBM XT.
  - BASIC ROMS come in two variants, 4 ROM images of 8k in size, and a combined 32K ROM image. You either need all four 8k images, or just the single 32K image.
 
 ROM Basic version C1.0
