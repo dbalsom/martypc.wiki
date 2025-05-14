@@ -50,7 +50,7 @@ As of 0.4.0, MartyPC emulates an XT-IDE controller, which has an open-source BIO
 
 If you wish to experiment with a more authentic IBM/Xebec hard disk controller, you'll need to source the the Xebec adapter ROM. If you select a machine configuration containing a hard disk controller and do not have the corresponding ROM, MartyPC will not start.
 
-MartyPC uses VHD (Virtual Hard Disk) files for its hard disk images. A 32MB DOS 3.30 formatted hard disk is supplied for you. It does not have a full DOS 3.30 distribution due to copyright - Microsoft has not yet released 3.30 as it has 2.0 and 4.0. You can copy the files off DOS 3.30 diskettes into C:\DOS to complete a 3.30 installation, or you can reformat the drive with a newer version of DOS if you so choose.
+MartyPC uses VHD (Virtual Hard Disk) files for its hard disk images. A 32MB DOS 3.30 formatted hard disk is supplied for you. It does not have a full DOS 3.30 distribution due to copyright - Microsoft has not yet released 3.30 as open-source, as it has 2.0 and 4.0. You can copy the files off DOS 3.30 diskettes into C:\DOS to complete a 3.30 installation, or you can reformat the drive with a newer version of DOS if you so choose.
 
 ### Creating a New Hard Drive Image (VHD)
 
