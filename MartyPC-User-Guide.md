@@ -6,10 +6,8 @@ initially, but here are some basic instructions and tips.
 
 ## Current Release Notes
 
-The current release version of MartyPC is **0.2.2**. 
-This version of MartyPC supports CGA and EGA graphics. VGA support is planned.
-
-The next release of MartyPC will be **0.3.0**.
+The current release version of MartyPC is **0.4.0**. 
+The next release of MartyPC will be **0.4.1**.
 
 ## Configuring MartyPC
 
