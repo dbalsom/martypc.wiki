@@ -26,6 +26,9 @@ Click on the title of the run you wish to use.
 To get a ZIP of the build, click the artifact link you see under "Artifacts". It doesn't look like a ZIP, but it is.
 ![image](https://github.com/user-attachments/assets/1ee4a0df-7692-44a2-9628-ddfe06265e6e)
 
+> [!IMPORTANT]  
+> If the link isn't clickable, you're not signed in!
+
 Unzip it wherever you want, and run MartyPC!
 
 If you run into any issues, let me know in [Issues](https://github.com/dbalsom/martypc/issues), but be aware that these nightly builds are not guaranteed to be free of bugs and issues as development progresses, although I try not to leave the main branch in an unusable state.
