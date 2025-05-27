@@ -2,11 +2,15 @@
 
 MartyPC can sometimes go a long time without official releases. 
 
-If you're feeling adventurous, but not quite up to the challenge of compiling MartyPC from source, you can try a nightly build from one of the GitHub Actions workflows.
+If you're feeling adventurous, but not quite up to the challenge of compiling MartyPC from source, you can try a nightly build from one of the GitHub Actions workflows. 
+
+> [!IMPORTANT]  
+> You must be signed in to your GitHub account to be able to download artifacts. Sorry, this is out of my control.
 
 Automatic builds are available for Windows 10+, Windows 7*, Linux, and Mac*
 
-*Support for these platforms is limited. If it works, great!
+> [!NOTE]  
+> (*)Support for these platforms is limited. If it works, great! If not, let me know, but I can't guarantee any quick fixes.
 
 To access these builds, go to the Actions tab [(or click here.)](https://github.com/dbalsom/martypc/actions)
 
