@@ -9,7 +9,7 @@ If you're feeling adventurous, but not quite up to the challenge of compiling Ma
 
 Automatic builds are available for Windows 10+, Windows 7*, Linux, and Mac*
 
-> [!NOTE]  
+> [!WARNING] 
 > (*)Support for these platforms is limited. If it works, great! If not, let me know, but I can't guarantee any quick fixes.
 
 To access these builds, go to the Actions tab [(or click here.)](https://github.com/dbalsom/martypc/actions)
