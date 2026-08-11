@@ -11,20 +11,41 @@ The actual service interrupt vector is configurable and should not be assumed to
 ### `Int 2Fh` Probe
 
 #### Input:
- * AX = F500h
- * BX = DEADh
- * CX = BEEFh
+ * AX == F500h
+ * BX == DEADh
+ * CX == BEEFh
 
 #### Output if running in MartyPC:
- * AL = FFh          `; AL==FFh = installed`
- * BX = 4D50h        `; "MP"`
- * CX = MartyPC version
+ * AL == FFh          `; AL==FFh = installed`
+ * BX == 4D50h        `; "MP"`
+ * CX == MartyPC version
     * MSB: Major Version
     * LSB: Minor Version
- * DL = service interrupt vector
- * DH = service flags
- * SI = API version (currently `0100h`)
+ * DL == service interrupt vector
+ * DH == service flags
+ * SI == API version (currently `0100h`)
 
 #### Service Flags
- * Bit 0: Service Interrupt Vector installed (0:no/1:yes)
+ * Bit 0: 
+    * 0             `; Service Interrupt Vector not installed`
+    * 1             `; Service Interrupt Vector installed`
+
+## MartyPC Service Interrupt Functions
+
+Interrupt functions are specified via `AH`, aligned with typical convention.
+
+### `00h` Service Control
+
+#### Input:
+ * BX == DEADh
+ * CX == BEEFh
+ * AL:
+    * 00h      `; disable MartyPC services`
+    * 01h      `; enable MartyPC services`
+    * 02h      `; query service state`
+
+#### Output:
+  * AL:
+     * 00h     `; services disabled`
+     * 01h     `; services enabled`
 
