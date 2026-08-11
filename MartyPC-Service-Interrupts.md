@@ -18,13 +18,12 @@ The actual service interrupt vector is configurable and should not be assumed to
 #### Output if running in MartyPC:
  * AL = FFh          `; AL==FFh = installed`
  * BX = 4D50h        `; "MP"`
- * CX = 4350h        `; "CP"`
- * DL = service interrupt vector
- * DH = service flags
- * SI = MartyPC version
+ * CX = MartyPC version
     * MSB: Major Version
     * LSB: Minor Version
- * DI = API version (currently `0100h`)
+ * DL = service interrupt vector
+ * DH = service flags
+ * SI = API version (currently `0100h`)
 
 #### Service Flags
  * Bit 0: Service Interrupt Vector installed (0:no/1:yes)
